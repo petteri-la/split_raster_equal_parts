@@ -1,0 +1,10 @@
+{
+  "ts||&Split raster layer to equal parts||fi": "&Jaa rasterikerros yhtä suuriin osiin",
+  "ts||Divide raster layer||fi": "Jaa rasterikerros",
+  "ts||Split raster layer to equal parts||fi": "Jaa rasterikerros yhtä suuriin osiin",
+  "ts||Layer to split||fi": "Jaettava kerros",
+  "ts||Layer for grid||fi": "Kerros ruudukkoa varten",
+  "ts||Overlapping of cut layers in meters||fi": "Leikkauskerrosten limitys metreinä",
+  "ts||Count of rows and columns||fi": "Rivien ja sarakkeiden lukumäärä",
+  "ts||Select save folder||fi": "Valitse tallennuskansio"
+}
